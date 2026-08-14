@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="FOZPE0039 – Práticas de Sustentabilidade no IFPR: Um estudo de caso do Campus Foz do Iguaçu."
+    >
+
+    <title>
+        FOZPE0039 | Práticas de Sustentabilidade no IFPR
+    </title>
+
+
+    <style>
+
+        /* ==================================================
+           VARIÁVEIS
+           ================================================== */
+
+        :root {
+
+            --green: #2f8f2f;
+            --green-dark: #1f5f22;
+            --lime: #8bc53f;
+
+            --text: #29231f;
+            --muted: #666666;
+
+            --background: #f5f6f4;
+            --white: #ffffff;
+
+            --border: #e1e7df;
+
+        }
+
+
+        /* ==================================================
+           CONFIGURAÇÕES GERAIS
+           ================================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            margin: 0;
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            color: var(--text);
+
+            background:
+                var(--background);
+
+            line-height: 1.6;
+
+        }
+
+
+        /* ==================================================
+           CABEÇALHO
+           ================================================== */
+
+        header {
+
+            background:
+                var(--white);
+
+            border-bottom:
+                1px solid
+                var(--border);
+
+        }
+
+
+        .header-inner {
+
+            width:
+                min(
+                    1180px,
+                    calc(100% - 32px)
+                );
+
+            min-height: 90px;
+
+            margin: 0 auto;
+
+            display: flex;
+
+            align-items: center;
+
+        }
+
+
+        .logo {
+
+            display: block;
+
+            width:
+                min(
+                    300px,
+                    100%
+                );
+
+            height: auto;
+
+        }
+
+
+        /* ==================================================
+           HERO
+           ================================================== */
+
+        .hero {
+
+            position: relative;
+
+            overflow: hidden;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    rgba(18, 76, 28, .96),
+                    rgba(31, 95, 34, .88)
+                );
+
+            color:
+                var(--white);
+
+        }
+
+
+        .hero-inner {
+
+            width:
+                min(
+                    1180px,
+                    calc(100% - 32px)
+                );
+
+            margin: 0 auto;
+
+            padding:
+                70px
+                0
+                75px;
+
+        }
+
+
+        .project-code {
+
+            margin:
+                0
+                0
+                12px;
+
+            color:
+                var(--lime);
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            letter-spacing:
+                .08em;
+
+            text-transform:
+                uppercase;
+
+        }
+
+
+        .hero h1 {
+
+            max-width: 950px;
+
+            margin: 0;
+
+            font-size:
+                clamp(
+                    32px,
+                    5vw,
+                    54px
+                );
+
+            line-height: 1.1;
+
+        }
+
+
+        .hero-line {
+
+            width: 60px;
+
+            height: 4px;
+
+            margin-top: 28px;
+
+            background:
+                var(--lime);
+
+        }
+
+
+        /* ==================================================
+           SEÇÕES
+           ================================================== */
+
+        .section {
+
+            width:
+                min(
+                    1050px,
+                    calc(100% - 32px)
+                );
+
+            margin: 0 auto;
+
+            padding:
+                65px
+                0;
+
+        }
+
+
+        .section h2 {
+
+            margin:
+                0
+                0
+                20px;
+
+            color:
+                var(--green-dark);
+
+            font-size:
+                clamp(
+                    28px,
+                    4vw,
+                    38px
+                );
+
+            line-height: 1.2;
+
+        }
+
+
+        .section h2::after {
+
+            content: "";
+
+            display: block;
+
+            width: 45px;
+
+            height: 3px;
+
+            margin-top: 12px;
+
+            background:
+                var(--green);
+
+        }
+
+
+        .section p {
+
+            max-width: 900px;
+
+            margin: 0;
+
+            color:
+                var(--muted);
+
+            font-size: 17px;
+
+            line-height: 1.75;
+
+        }
+
+
+        /* ==================================================
+           OBJETIVO GERAL
+           ================================================== */
+
+        .objective {
+
+            background:
+                var(--white);
+
+            border-left:
+                5px
+                solid
+                var(--green);
+
+            padding:
+                28px
+                30px;
+
+            border-radius:
+                0
+                8px
+                8px
+                0;
+
+            box-shadow:
+                0
+                3px
+                14px
+                rgba(
+                    0,
+                    0,
+                    0,
+                    .06
+                );
+
+        }
+
+
+        .objective p {
+
+            max-width: none;
+
+            margin: 0;
+
+        }
+
+
+        /* ==================================================
+           PARTICIPAÇÃO
+           ================================================== */
+
+        .participation {
+
+            background:
+                var(--green-dark);
+
+            color:
+                var(--white);
+
+        }
+
+
+        .participation-inner {
+
+            width:
+                min(
+                    1050px,
+                    calc(100% - 32px)
+                );
+
+            margin: 0 auto;
+
+            padding:
+                55px
+                0;
+
+            text-align: center;
+
+        }
+
+
+        .participation h2 {
+
+            margin:
+                0
+                0
+                12px;
+
+            color:
+                var(--white);
+
+            font-size:
+                clamp(
+                    27px,
+                    4vw,
+                    36px
+                );
+
+        }
+
+
+        .participation h2::after {
+
+            content: "";
+
+            display: block;
+
+            width: 45px;
+
+            height: 3px;
+
+            margin:
+                12px
+                auto
+                0;
+
+            background:
+                var(--lime);
+
+        }
+
+
+        .participation p {
+
+            max-width: 700px;
+
+            margin:
+                0
+                auto
+                24px;
+
+            color:
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .88
+                );
+
+            font-size: 16px;
+
+        }
+
+
+        .research-button {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding:
+                13px
+                24px;
+
+            background:
+                var(--lime);
+
+            color:
+                #173d19;
+
+            border-radius: 5px;
+
+            text-decoration: none;
+
+            font-weight: 700;
+
+            font-size: 15px;
+
+            transition:
+                transform
+                .15s
+                ease;
+
+        }
+
+
+        .research-button:hover {
+
+            transform:
+                translateY(-1px);
+
+        }
+
+
+        /* ==================================================
+           IMAGEM DO CAMPUS
+           ================================================== */
+
+        .campus-image {
+
+            width: 100%;
+
+            display: block;
+
+        }
+
+
+        .campus-image img {
+
+            display: block;
+
+            width: 100%;
+
+            height: auto;
+
+            max-height: 520px;
+
+            object-fit: cover;
+
+        }
+
+
+        /* ==================================================
+           RODAPÉ
+           ================================================== */
+
+        footer {
+
+            padding:
+                20px;
+
+            background:
+                var(--green-dark);
+
+            color:
+                rgba(
+                    255,
+                    255,
+                    255,
+                    .82
+                );
+
+            text-align: center;
+
+            font-size: 13px;
+
+        }
+
+
+        /* ==================================================
+           RESPONSIVIDADE
+           ================================================== */
+
+        @media (max-width: 700px) {
+
+
+            .header-inner {
+
+                min-height: 75px;
+
+            }
+
+
+            .logo {
+
+                width: 260px;
+
+            }
+
+
+            .hero-inner {
+
+                padding:
+                    50px
+                    0
+                    55px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size:
+                    clamp(
+                        28px,
+                        8vw,
+                        40px
+                    );
+
+            }
+
+
+            .section {
+
+                padding:
+                    48px
+                    0;
+
+            }
+
+
+            .section p {
+
+                font-size: 16px;
+
+            }
+
+
+            .objective {
+
+                padding:
+                    22px;
+
+            }
+
+
+            .participation-inner {
+
+                padding:
+                    45px
+                    0;
+
+            }
+
+
+            .campus-image img {
+
+                max-height: none;
+
+            }
+
+        }
+
+
+        @media (max-width: 400px) {
+
+
+            .header-inner {
+
+                width:
+                    calc(
+                        100% - 24px
+                    );
+
+            }
+
+
+            .logo {
+
+                width: 235px;
+
+            }
+
+
+            .hero-inner {
+
+                width:
+                    calc(
+                        100% - 24px
+                    );
+
+            }
+
+
+            .section {
+
+                width:
+                    calc(
+                        100% - 24px
+                    );
+
+            }
+
+
+            .objective {
+
+                padding:
+                    18px;
+
+            }
+
+
+            .research-button {
+
+                width: 100%;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==================================================
+         CABEÇALHO
+         ================================================== -->
+
+    <header>
+
+        <div class="header-inner">
+
+            <img
+                class="logo"
+                src="logo-ifpr.png"
+                alt="Instituto Federal do Paraná - Campus Foz do Iguaçu"
+            >
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ==================================================
+         APRESENTAÇÃO DO PROJETO
+         ================================================== -->
+
+    <section class="hero">
+
+        <div class="hero-inner">
+
+            <p class="project-code">
+                Projeto de Pesquisa · FOZPE0039
+            </p>
+
+
+            <h1>
+
+                Práticas de Sustentabilidade no IFPR:
+                Um estudo de caso do Campus Foz do Iguaçu.
+
+            </h1>
+
+
+            <div class="hero-line"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         OBJETIVO GERAL
+         ================================================== -->
+
+    <section
+        id="objetivo"
+        class="section"
+    >
+
+        <h2>
+            Objetivo Geral
+        </h2>
+
+
+        <div class="objective">
+
+            <p>
+
+                Investigar, propor e avaliar práticas de sustentabilidade
+                no Instituto Federal do Paraná – Campus Foz do Iguaçu, por
+                meio de análises quantitativas e qualitativas apoiadas em
+                Tecnologia da Informação, visando a fortalecer a missão
+                institucional do IFPR de promover educação pública de
+                excelência e comprometida com o desenvolvimento sustentável.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         PARTICIPAÇÃO NA PESQUISA
+         ================================================== -->
+
+    <section
+        id="pesquisa"
+        class="participation"
+    >
+
+        <div class="participation-inner">
+
+            <h2>
+                Participe da pesquisa sobre Percepção da Sustentabilidade
+            </h2>
+
+
+            <p>
+
+                A participação da comunidade é importante para o
+                desenvolvimento deste estudo.
+
+            </p>
+
+
+            <a
+                class="research-button"
+                href="https://projeto-sustentabilidade-ifpr.github.io/pesquisa/"
+            >
+
+                Acessar a pesquisa
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         IMAGEM DO CAMPUS
+         ================================================== -->
+
+    <section class="campus-image">
+
+        <img
+            src="https://ifpr.edu.br/foz-do-iguacu/wp-content/uploads/sites/12/2026/06/Drone-Fernando-4-2048x1152-1.webp"
+            alt="Vista aérea do IFPR Campus Foz do Iguaçu"
+            loading="lazy"
+        >
+
+    </section>
+
+
+
+    <!-- ==================================================
+         RODAPÉ
+         ================================================== -->
+
+    <footer>
+
+        Instituto Federal do Paraná ·
+        Campus Foz do Iguaçu
+
+    </footer>
+
+
+</body>
+
+</html>
